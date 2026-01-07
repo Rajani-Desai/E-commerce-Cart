@@ -1,0 +1,14 @@
+.dashboarde-div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#logout{
+    border:none;
+    background-color: red;
+    padding: 10px;
+    border-radius: 10px;
+}
+.filters{
+    height: 30px;
+}
